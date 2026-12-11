@@ -22,7 +22,7 @@ body { background: #FFFFFF; }
     font-family: "SF Arabic", "Geeza Pro", "Noto Naskh Arabic", "Noto Sans Arabic", system-ui, -apple-system, "Segoe UI", sans-serif;
     line-height: 1.75;
 }
-.lw-page a { color: #0F3B34; }
+.lw-page a:not(.lw-btn) { color: #0F3B34; }
 .lw-badge {
     background: #16191B;
     color: #FFFFFF;
@@ -95,7 +95,7 @@ body { background: #FFFFFF; }
 .lw-strip div { background: #F6F3EE; padding: 16px 12px; text-align: center; }
 .lw-strip strong { display: block; font-size: 18px; color: #0F3B34; }
 .lw-strip span { font-size: 13px; color: #5A5A5A; }
-.lw-section { padding: 34px 20px 6px; }
+.lw-section { padding: 34px 20px 6px; scroll-margin-top: 92px; }
 .lw-section h2 { font-size: 23px; margin: 0 0 16px; }
 .lw-label { font-size: 12px; font-weight: 700; color: #B8832A; letter-spacing: 0.08em; margin: 0 0 6px; }
 .lw-text { margin: 0 0 12px; font-size: 15px; color: #4A4A4A; }
@@ -139,7 +139,6 @@ body { background: #FFFFFF; }
     font-size: 16px;
     color: #16191B;
 }
-.lw-field select { appearance: none; background-image: none; }
 .lw-field input:focus,
 .lw-field select:focus { outline: 2px solid #0F3B34; outline-offset: 1px; border-color: #0F3B34; }
 .lw-form-card .lw-btn { width: 100%; }
@@ -170,7 +169,7 @@ body { background: #FFFFFF; }
     text-align: center;
     padding: 0 16px;
 }
-.lw-cta { margin: 34px 20px; background: #0F3B34; color: #FFFFFF; border-radius: 22px; padding: 26px 22px; }
+.lw-cta { margin: 34px 20px; scroll-margin-top: 92px; background: #0F3B34; color: #FFFFFF; border-radius: 22px; padding: 26px 22px; }
 .lw-cta h2 { margin: 0 0 8px; font-size: 22px; }
 .lw-cta p { margin: 0 0 18px; color: #D9E4E0; font-size: 15px; }
 .lw-footer { border-top: 1px solid #E6E2DA; padding: 22px 20px 40px; display: grid; gap: 10px; }
